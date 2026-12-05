@@ -1,0 +1,26 @@
+{
+  "name": "sparkcut-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.30.2",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "dev": "node server/index.ts --dev",
+    "start": "node server/index.ts",
+    "build": "node node_modules/typescript/bin/tsc --noEmit && node node_modules/vite/bin/vite.js build",
+    "test": "node --test tests/core.test.ts"
+  },
+  "dependencies": {
+    "lucide-react": "0.511.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "5.8.3",
+    "vite": "6.4.1"
+  }
+}
